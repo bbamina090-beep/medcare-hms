@@ -1,6 +1,5 @@
 const I18N = {
   kk: {
-    brandSub: "АУРУХАНА ЖҮЙЕСІ",
     navHome: "Басты",
     navDash: "Панель",
     navPatients: "Науқастар",
@@ -13,7 +12,7 @@ const I18N = {
     page4Badge: "4/6 бет • Дәрігерлер",
     page5Badge: "5/6 бет • Жазылу",
     page6Badge: "6/6 бет • Кіру",
-    heroTitle: "Үйде болыңыз.<br>Қауіпсіз болыңыз.",
+    heroTitle: "Үйде болыңыз. Қауіпсіз болыңыз.",
     heroDesc: "MedCare — балалар және ересектер бөлімдерінің палаталарын, науқастарды, дәрігерлер кестесін және онлайн жазылуды біріктіретін жүйе.",
     heroBtn: "Басқару панеліне өту →",
     quickTitle: "⚡ Жылдам қызметтер",
@@ -26,7 +25,7 @@ const I18N = {
     qLog: "Қызметкерлерге",
     qLogSub: "Жүйеге кіру",
     hospTitle: "🏥 Астана қалалық №1 көпсалалы ауруханасы",
-    hospDesc: "Жедел жәрдем және қабылдау бөлімі тәулік бойы (24/7) жұмыс істейді. Балалар бөлімі (0–17 жас) және ересектер бөлімі (18+ жас) бөлек жұмыс істейді.",
+    hospDesc: "Жедел жәрдем және қабылдау бөлімі тәулік бойы (24/7) жұмыс істейді. Балалар бөлімі (18 жасқа дейін) және ересектер бөлімі (18 жастан бастап) бөлек жұмыс істейді.",
     infoTitle: "📌 Бөлімшелер туралы толық ақпарат",
     infoPed: "• Балалар бөлімі (18 жасқа дейін): педиатрия, балалар пульмонологиясы, тәулік бойы мейірбикелік бақылау.",
     infoAd: "• Ересектер бөлімі (18 жастан бастап): терапия, кардиология, хирургия және жансақтау бөлімі.",
@@ -82,10 +81,10 @@ const I18N = {
     dDoctor: "Қараушы дәрігер",
     dTreat: "Тағайындалған ем және жағдайы",
     yearsSuffix: "жас",
-    daysSuffix: "күн"
+    daysSuffix: "күн",
+    footerText: "MedCare — Аурухана басқару жүйесі (HMS). Балалар (<18) және ересектер (18+) бөлімдері."
   },
   ru: {
-    brandSub: "СИСТЕМА БОЛЬНИЦЫ",
     navHome: "Главная",
     navDash: "Панель",
     navPatients: "Пациенты",
@@ -98,7 +97,7 @@ const I18N = {
     page4Badge: "4/6 стр. • Врачи",
     page5Badge: "5/6 стр. • Запись",
     page6Badge: "6/6 стр. • Вход",
-    heroTitle: "Оставайтесь дома.<br>Будьте в безопасности.",
+    heroTitle: "Оставайтесь дома. Будьте в безопасности.",
     heroDesc: "MedCare — система управления детским и взрослым отделениями, койками, расписанием врачей и онлайн-записью.",
     heroBtn: "Перейти на панель →",
     quickTitle: "⚡ Быстрые сервисы",
@@ -111,7 +110,7 @@ const I18N = {
     qLog: "Персоналу",
     qLogSub: "Вход в систему",
     hospTitle: "🏥 Городская многопрофильная больница №1 (Астана)",
-    hospDesc: "Приёмное отделение и скорая помощь работают круглосуточно (24/7). Детское отделение (0–17 лет) и взрослое отделение (18+ лет) разделены.",
+    hospDesc: "Приёмное отделение и скорая помощь работают круглосуточно (24/7). Детское отделение (до 18 лет) и взрослое отделение (от 18 лет) разделены.",
     infoTitle: "📌 Подробно об отделениях",
     infoPed: "• Детское отделение (до 18 лет): педиатрия, детская пульмонология, круглосуточный уход.",
     infoAd: "• Взрослое отделение (от 18 лет): терапия, кардиология, хирургия и реанимация.",
@@ -167,10 +166,10 @@ const I18N = {
     dDoctor: "Лечащий врач",
     dTreat: "Назначенное лечение и состояние",
     yearsSuffix: "лет",
-    daysSuffix: "дн."
+    daysSuffix: "дн.",
+    footerText: "MedCare — Система управления больницей (HMS). Детское (<18) и взрослое (18+) отделения."
   },
   en: {
-    brandSub: "HOSPITAL SYSTEM",
     navHome: "Home",
     navDash: "Dashboard",
     navPatients: "Patients",
@@ -183,8 +182,8 @@ const I18N = {
     page4Badge: "4/6 page • Doctors",
     page5Badge: "5/6 page • Booking",
     page6Badge: "6/6 page • Login",
-    heroTitle: "Stay Home.<br>Stay Safe.",
-    heroDesc: "MedCare — mobile hospital management system for pediatric & adult wards, patient records, doctors, and bookings.",
+    heroTitle: "Stay Home. Stay Safe.",
+    heroDesc: "MedCare — hospital management system for pediatric & adult wards, beds, physician schedules, and online appointments.",
     heroBtn: "Go to Dashboard →",
     quickTitle: "⚡ Quick Services",
     qBook: "Book Appointment",
@@ -252,7 +251,8 @@ const I18N = {
     dDoctor: "Attending Physician",
     dTreat: "Treatment Plan & Status",
     yearsSuffix: "yrs",
-    daysSuffix: "days"
+    daysSuffix: "days",
+    footerText: "MedCare — Hospital Management System (HMS). Pediatric (<18) and Adult (18+) departments."
   }
 };
 
@@ -418,7 +418,6 @@ const DOCTORS_DATA = [
     statusText: { kk: "Орнында", ru: "На приёме", en: "Available" }
   },
   {
-    id: 2,
     initials: "СӘ",
     dept: "pediatric",
     name: { kk: "Д-р Смағұлова Әйгерім", ru: "Д-р Смагулова Айгерим", en: "Dr. Aigerim Smagulova" },
@@ -495,7 +494,7 @@ function showToast(message) {
     toast = document.createElement("div");
     toast.id = "appToast";
     toast.className = "toast";
-    document.querySelector(".phone-frame").appendChild(toast);
+    document.body.appendChild(toast);
   }
   toast.textContent = message;
   toast.classList.add("show");
@@ -589,16 +588,16 @@ function openPatientModal(id) {
   const badgeClass = p.status === "recovered" ? "green" : p.status === "critical" ? "red" : "amber";
 
   overlay.innerHTML = `
-    <div class="detail-sheet">
+    <div class="detail-modal">
       <div class="detail-header">
         <div>
-          <div style="font-size:17px;font-weight:800;">${p.name[lang]}</div>
-          <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">${p.ward}</div>
+          <div style="font-size:19px;font-weight:800;">${p.name[lang]}</div>
+          <div style="font-size:13px;color:var(--text-muted);margin-top:3px;">${p.ward}</div>
         </div>
         <button class="close-btn" id="closePatientModal">✕</button>
       </div>
 
-      <div style="margin-bottom:12px;">
+      <div style="margin-bottom:14px;">
         <span class="badge ${badgeClass}">${p.statusText[lang]}</span>
       </div>
 
@@ -621,13 +620,13 @@ function openPatientModal(id) {
         </div>
       </div>
 
-      <div class="detail-box" style="margin-bottom:12px;">
+      <div class="detail-box" style="margin-bottom:14px;">
         <small>${dict.dDiag}</small>
         <strong>${p.diagnosis[lang]}</strong>
       </div>
 
       <div class="treatment-box">
-        <div style="font-weight:700;margin-bottom:4px;color:var(--primary-dark);">${dict.dTreat}</div>
+        <div style="font-weight:700;margin-bottom:5px;color:var(--primary-dark);">${dict.dTreat}</div>
         <div>${p.treatment[lang]}</div>
       </div>
     </div>
@@ -664,7 +663,7 @@ function renderDoctors() {
       <div class="item-info">
         <div class="item-title">${d.name[lang]}</div>
         <div class="item-sub">${d.role[lang]}</div>
-        <div class="item-sub" style="margin-top:2px;color:var(--primary-dark);font-weight:600;">${d.schedule[lang]}</div>
+        <div class="item-sub" style="margin-top:3px;color:var(--primary-dark);font-weight:600;">${d.schedule[lang]}</div>
       </div>
       <span class="badge ${badgeClass}">${d.statusText[lang]}</span>
     `;
